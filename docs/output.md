@@ -6,10 +6,10 @@ The current workflow performs quality control of input sequencing reads using Fa
 
 ## Pipeline overview
 
-| Output directory | Description |
-| --- | --- |
-| `fastqc/` | Per-sample FastQC reports and compressed result files. |
-| `multiqc/` | Aggregated MultiQC report, data files and plots. |
+| Output directory | Description                                                                       |
+| ---------------- | --------------------------------------------------------------------------------- |
+| `fastqc/`        | Per-sample FastQC reports and compressed result files.                            |
+| `multiqc/`       | Aggregated MultiQC report, data files and plots.                                  |
 | `pipeline_info/` | Pipeline execution reports, trace, workflow DAG and software version information. |
 
 ## FastQC
