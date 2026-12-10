@@ -6,7 +6,7 @@
 
 ## Introduction
 
-<!-- TODO nf-core: Add documentation about anything specific to running your pipeline. For general topics, please point to (and add to) the main nf-core website. -->
+The current workflow performs quality control on input FASTQ files using FastQC and aggregates the results with MultiQC. Population-genetic analyses, such as complexity-of-infection estimation and relatedness calculations, are not yet implemented.
 
 ## Samplesheet input
 
